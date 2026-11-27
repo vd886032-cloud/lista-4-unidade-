@@ -41,5 +41,6 @@ app.post('/alunos', (req: Request, res: Response) => {
 const HOST = '0.0.0.0';
 
 app.listen(PORTA, HOST, () => {
-  console.log(`Servidor disponível em http://${HOST}:${PORTA}/cadastro.html`);
+  console.log(`Servidor iniciado na porta ${PORTA}
+    http://127.0.0.1:3000/cadastro.html`);
 });
