@@ -38,6 +38,8 @@ app.post('/alunos', (req: Request, res: Response) => {
   }
 });
  
-app.listen(PORTA, () => {
-  console.log(`Servidor em http://localhost:${PORTA}/cadastro.html`);
+const HOST = '0.0.0.0';
+
+app.listen(PORTA, HOST, () => {
+  console.log(`Servidor disponível em http://${HOST}:${PORTA}/cadastro.html`);
 });
